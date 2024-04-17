@@ -1,3 +1,12 @@
+## Introductie
+
+## Opdracht Analyse
+## Nieuw Ontwerp
+## Wat ik heb gebouwd
+## Tests
+## Project Integratie
+
+## Definitions Of Done
 Deze opdracht is done als:
 
 Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
