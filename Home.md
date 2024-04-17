@@ -14,6 +14,12 @@
 [Hier](https://github.com/KaanKalmi/S10-enhanced-website/commits/main/) staat alles in wat ik heb gedaan per commit, hierdoor hoef ik de bouwfase niet te documenteren.
 
 ## Tests
+### Stappenplan
+1. Test de performance van jouw project, maak issues aan en documenteer je bevindingen in de wiki.
+1. Test jouw project op meerdere devices en browsers, maak issues aan en documenteer je bevindingen in de wiki.
+1. Test de toegankelijkheid van jouw project, maak issues aan en documenteer je bevindingen in de wiki.
+1. Test de bruikbaarheid van jouw project, maak issues aan en documenteer je bevindingen in de wiki.
+
 
 ## Project Integratie
 
