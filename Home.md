@@ -1,5 +1,17 @@
 ## Introductie
 
+### Context
+Deze leertaak hoort bij sprint 10 "User Experience". Dit is een leertaak die je individueel of in een team uitvoert voor een opdrachtgever.
+
+### Doel van deze opdracht
+Je leert hoe je een interactieve website kan ontwerpen en maken die je met client-side scripting kan verrijken. Hierbij omarmen wij het concept Progressive Enhancement:
+
+Eerst bouw je de Core Functionality in HTML, zo nodig met server-side rendering. De content layer. Zodat je website het in de meest eenvoudige vorm goed doet. 
+
+Daarna voeg je CSS toe voor de Presentation Layer.
+
+Tot slot voeg je extra enhancements toe om de User Experience te verbeteren.
+
 ## Opdracht Analyse
 ### Sprintplanning
 * Lees de instructies van deze leertaak zorgvuldig door
