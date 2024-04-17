@@ -1,9 +1,14 @@
 ## Introductie
 
 ## Opdracht Analyse
+
 ## Nieuw Ontwerp
+
 ## Wat ik heb gebouwd
+[Hier](https://github.com/KaanKalmi/S10-enhanced-website/commits/main/) staat alles in wat ik heb gedaan per commit, hierdoor hoef ik de bouwfase niet te documenteren.
+
 ## Tests
+
 ## Project Integratie
 
 ## Definitions Of Done
