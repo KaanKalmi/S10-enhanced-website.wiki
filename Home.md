@@ -4,14 +4,9 @@
 Deze leertaak hoort bij sprint 10 "User Experience". Dit is een leertaak die je individueel of in een team uitvoert voor een opdrachtgever.
 
 ### Doel van deze opdracht
-Je leert hoe je een interactieve website kan ontwerpen en maken die je met client-side scripting kan verrijken. Hierbij omarmen wij het concept Progressive Enhancement:
-
-Eerst bouw je de Core Functionality in HTML, zo nodig met server-side rendering. De content layer. Zodat je website het in de meest eenvoudige vorm goed doet. 
-
-Daarna voeg je CSS toe voor de Presentation Layer.
-
-Tot slot voeg je extra enhancements toe om de User Experience te verbeteren.
+Je leert hoe je een interactieve website kan ontwerpen en maken die je met client-side scripting kan verrijken. Hierbij omarmen wij het concept Progressive Enhancement en houden we de focus op User Experience en Performance van de website.
 ***
+
 # Opdracht Analyse
 ### Sprintplanning
 * Lees de instructies van deze leertaak zorgvuldig door
@@ -20,6 +15,7 @@ Tot slot voeg je extra enhancements toe om de User Experience te verbeteren.
 * Bespreek met het projectteam wat je aan werk verwacht en maak aantekeningen. (wat komt je bekend voor, wat heb je al vaker gedaan of wat lijkt je lastig)
 * Bedenk en schets met je projectteam hoe je User Generated Content client-side kan posten met een fetch.
 ***
+
 # Nieuw Ontwerp
 
 ***
@@ -27,6 +23,7 @@ Tot slot voeg je extra enhancements toe om de User Experience te verbeteren.
 [Hier](https://github.com/KaanKalmi/S10-enhanced-website/commits/main/) staat alles in wat ik heb gedaan per commit, hierdoor hoef ik de bouwfase niet te documenteren.
 
 ***
+
 # Tests
 ### Stappenplan
 1. Test de performance van jouw project, maak issues aan en documenteer je bevindingen in de wiki.
@@ -35,9 +32,11 @@ Tot slot voeg je extra enhancements toe om de User Experience te verbeteren.
 1. Test de bruikbaarheid van jouw project, maak issues aan en documenteer je bevindingen in de wiki.
 
 ***
+
 # Project Integratie
 
 ***
+
 # Definitions Of Done
 Deze opdracht is done als:
 
