@@ -1,4 +1,4 @@
-## Introductie
+# Introductie
 
 ### Context
 Deze leertaak hoort bij sprint 10 "User Experience". Dit is een leertaak die je individueel of in een team uitvoert voor een opdrachtgever.
@@ -11,31 +11,34 @@ Eerst bouw je de Core Functionality in HTML, zo nodig met server-side rendering.
 Daarna voeg je CSS toe voor de Presentation Layer.
 
 Tot slot voeg je extra enhancements toe om de User Experience te verbeteren.
-
-## Opdracht Analyse
+***
+# Opdracht Analyse
 ### Sprintplanning
 * Lees de instructies van deze leertaak zorgvuldig door
 * Bekijk de verschillende fases van de DLC en wat je per fase gaat doen
 * Bekijk de [planning van sprint 10](https://programma.fdnd.nl/data-driven-web/user-experience) en wat je per week gaat doen
 * Bespreek met het projectteam wat je aan werk verwacht en maak aantekeningen. (wat komt je bekend voor, wat heb je al vaker gedaan of wat lijkt je lastig)
 * Bedenk en schets met je projectteam hoe je User Generated Content client-side kan posten met een fetch.
+***
+# Nieuw Ontwerp
 
-## Nieuw Ontwerp
-
-## Wat ik heb gebouwd
+***
+# Wat ik heb gebouwd
 [Hier](https://github.com/KaanKalmi/S10-enhanced-website/commits/main/) staat alles in wat ik heb gedaan per commit, hierdoor hoef ik de bouwfase niet te documenteren.
 
-## Tests
+***
+# Tests
 ### Stappenplan
 1. Test de performance van jouw project, maak issues aan en documenteer je bevindingen in de wiki.
 1. Test jouw project op meerdere devices en browsers, maak issues aan en documenteer je bevindingen in de wiki.
 1. Test de toegankelijkheid van jouw project, maak issues aan en documenteer je bevindingen in de wiki.
 1. Test de bruikbaarheid van jouw project, maak issues aan en documenteer je bevindingen in de wiki.
 
+***
+# Project Integratie
 
-## Project Integratie
-
-## Definitions Of Done
+***
+# Definitions Of Done
 Deze opdracht is done als:
 
 Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
