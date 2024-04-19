@@ -16,7 +16,7 @@ Je leert hoe je een interactieve website kan ontwerpen en maken die je met clien
 * Bedenk en schets met je projectteam hoe je User Generated Content client-side kan posten met een fetch.
 ***
 
-# Nieuw Ontwerp
+# Oud Ontwerp
 Schetsen tijdens de sprint planning (sprint 9):
 
 <img src="https://github.com/KaanKalmi/interactive-functionality/assets/144000125/884d09a7-e068-463d-99f5-41d354aba281" width=450px>
