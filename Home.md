@@ -26,6 +26,9 @@ Design gebaseerd op:
 ![image](https://github.com/KaanKalmi/interactive-functionality/assets/144000125/fce90e5f-cead-4074-820f-bde3d34e4566)
 
 ![image](https://github.com/KaanKalmi/interactive-functionality/assets/144000125/ea70be74-1f17-4824-aeaa-9c9baac0845e)
+
+# Nieuw Ontwerp
+
 ***
 
 # Wat ik heb gebouwd
