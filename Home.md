@@ -23,11 +23,22 @@ Schetsen tijdens de sprint planning (sprint 9):
 
 Design gebaseerd op:
 
-![image](https://github.com/KaanKalmi/interactive-functionality/assets/144000125/fce90e5f-cead-4074-820f-bde3d34e4566)
+<img src="https://github.com/KaanKalmi/interactive-functionality/assets/144000125/fce90e5f-cead-4074-820f-bde3d34e4566" width=450px>
 
-![image](https://github.com/KaanKalmi/interactive-functionality/assets/144000125/ea70be74-1f17-4824-aeaa-9c9baac0845e)
+<img src="https://github.com/KaanKalmi/interactive-functionality/assets/144000125/ea70be74-1f17-4824-aeaa-9c9baac0845e" width=450px>
 
 # Nieuw Ontwerp
+> Color palette
+
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/f3c5ce3f-e78f-44df-858e-7e07aa19e173">
+
+> Voorbeeld Dashboard
+
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/a394bdde-bf70-462a-882a-d6d80b7738b7">
+
+> Light/Dark mode switch
+
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/1163e161-1661-4d78-8c80-6123ebe617d9">
 
 ***
 
