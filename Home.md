@@ -30,15 +30,15 @@ Design gebaseerd op:
 # Nieuw Ontwerp
 > Color palette
 
-<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/f3c5ce3f-e78f-44df-858e-7e07aa19e173">
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/af92e53e-2048-47b7-9e26-1ef0ecdc4ec6">
 
 > Voorbeeld Dashboard
 
-<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/a394bdde-bf70-462a-882a-d6d80b7738b7">
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/6db1eba0-f1e7-4676-bc31-a44196bff29d">
 
 > Light/Dark mode switch
 
-<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/1163e161-1661-4d78-8c80-6123ebe617d9">
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/30b68db1-9792-45fe-b3dc-144c32089db2">
 
 ***
 
