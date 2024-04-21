@@ -30,7 +30,7 @@ Design gebaseerd op:
 # Nieuw Ontwerp
 > Color palette
 
-<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/af92e53e-2048-47b7-9e26-1ef0ecdc4ec6">
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/8a0716ae-8611-47a8-a354-e0f632bbc66f">
 
 > Voorbeeld Dashboard
 
