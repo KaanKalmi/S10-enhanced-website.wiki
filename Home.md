@@ -38,7 +38,8 @@ Design gebaseerd op:
 
 > Light/Dark mode switch
 
-<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/30b68db1-9792-45fe-b3dc-144c32089db2">
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/7e2c6c4d-b8b6-4707-9e97-bbb43208aa57">
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/e876a0b7-9c87-4c09-beab-d8e4d8faef9c">
 
 ***
 
