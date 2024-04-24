@@ -55,6 +55,13 @@ Design gebaseerd op:
 1. Test de toegankelijkheid van jouw project, maak issues aan en documenteer je bevindingen in de wiki.
 1. Test de bruikbaarheid van jouw project, maak issues aan en documenteer je bevindingen in de wiki.
 
+### Image responsiveness test
+JPG formaat:
+
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/1eff792d-5599-4f74-b620-9dc84ba6d808" width=750>
+
+AVIF formaat:
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/c092bdae-2bbc-4797-a210-5a33040d5f78" width=750>
 ***
 
 # Project Integratie
