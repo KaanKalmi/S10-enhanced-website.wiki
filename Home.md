@@ -60,9 +60,10 @@ JPG formaat:
 
 <img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/1eff792d-5599-4f74-b620-9dc84ba6d808" width=750>
 
-AVIF formaat:
+AVIF formaat + resized:
 
-<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/ae71d0be-3249-4334-bb9c-6872fdda200f" width=750>
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/bc0c0c02-8e88-431a-b811-a26372e345a1" width=750>
+
 ***
 
 # Project Integratie
