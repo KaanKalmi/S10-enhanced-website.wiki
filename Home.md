@@ -25,7 +25,7 @@ Design gebaseerd op:
 
 <img src="https://github.com/KaanKalmi/interactive-functionality/assets/144000125/fce90e5f-cead-4074-820f-bde3d34e4566" width=450px>
 
-<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/6d1627ba-1b77-448c-a3d8-cfd4b3cfd6b4" width=450px>
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/5ed1f0c6-edfa-46bb-87ef-233086fd656d" width=450px>
 
 # Nieuw Ontwerp
 > Color palette
@@ -62,7 +62,7 @@ JPG formaat:
 
 AVIF formaat:
 
-<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/c092bdae-2bbc-4797-a210-5a33040d5f78" width=750>
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/ae71d0be-3249-4334-bb9c-6872fdda200f" width=750>
 ***
 
 # Project Integratie
