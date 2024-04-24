@@ -25,7 +25,7 @@ Design gebaseerd op:
 
 <img src="https://github.com/KaanKalmi/interactive-functionality/assets/144000125/fce90e5f-cead-4074-820f-bde3d34e4566" width=450px>
 
-<img src="https://github.com/KaanKalmi/interactive-functionality/assets/144000125/ea70be74-1f17-4824-aeaa-9c9baac0845e" width=450px>
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/6d1627ba-1b77-448c-a3d8-cfd4b3cfd6b4" width=450px>
 
 # Nieuw Ontwerp
 > Color palette
