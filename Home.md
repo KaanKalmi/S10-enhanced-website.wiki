@@ -46,6 +46,54 @@ Design gebaseerd op:
 # Wat ik heb gebouwd
 [Hier](https://github.com/KaanKalmi/S10-enhanced-website/commits/main/) staat alles in wat ik heb gedaan per commit.
 
+### Theme Selection Feature
+Hoe de HTML van de theme selector eruit ziet:
+
+```html
+<div class="theme-switcher">
+   <button data-theme="dark" aria-pressed="true">Dark</button>
+   <button data-theme="forest" aria-pressed="false">Forest</button>
+   <button data-theme="light" aria-pressed="false">Light</button>
+   <button data-theme="cherry" aria-pressed="false">Cherry</button>
+</div>
+```
+
+Hoe de CSS van de theme selector eruit ziet:
+```css
+:root,
+[data-selected-theme="dark"] {
+    --text:#e9e8ec;
+    --bg:#0d0b12;
+    --prim:#ae9ed5;
+    --sec:#412684;
+    --accent:#794ee1;
+}
+
+[data-selected-theme="forest"] {
+    --text:#f0f0f0;
+    --bg:#0c130f;
+    --prim:#9adab7;
+    --sec:#1c9453;
+    --accent:#2cf588;
+}
+
+[data-selected-theme="light"] {
+    --text: #0d0a0a;
+    --bg: #FEFEFE;
+    --prim: #B2AC88;
+    --sec: #c1c5b1;
+    --accent: #a0b095;
+}
+
+[data-selected-theme="cherry"] {
+    --text:#0a151a;
+    --bg:#fff7f7;
+    --prim:#D2042D;
+    --sec:#fc77f0;
+    --accent:#fc4672;
+}
+```
+
 Hoe de JS van de theme selector eruit ziet en wat het doet:
 ```JS
 // Definieer een selector voor de knop die momenteel wordt ingedrukt
