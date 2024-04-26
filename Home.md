@@ -47,7 +47,8 @@ Schetsen tijdens de sprint planning (sprint 9):
 [Hier](https://github.com/KaanKalmi/S10-enhanced-website/commits/main/) staat alles in wat ik heb gedaan per commit.
 
 ### Theme Selection Feature
-Hoe de HTML van de theme selector eruit ziet:
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/bc6a923c-5c17-4416-9c14-f184cf52a967" width=75 height=75 display=inline>
+HTML voor de theme selector:
 
 ```html
 <div class="theme-switcher">
@@ -59,8 +60,9 @@ Hoe de HTML van de theme selector eruit ziet:
    <button data-theme="cherry" aria-pressed="false">Cherry</button>
 </div>
 ```
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/7a53ad17-277f-4895-a4bc-09061e941009" width=75 height=75 display=inline>
+CSS voor de theme selector:
 
-Hoe de CSS van de theme selector eruit ziet:
 ```css
 :root, /* Psuedo class dat de root van het document ( in this case: <html> ) selecteert*/
 [data-selected-theme="dark"] { /* Dit is een attribute selector die elk element selecteert met de value 'dark' voor het data-selected-theme*/
@@ -96,7 +98,9 @@ Hoe de CSS van de theme selector eruit ziet:
 }
 ```
 
-Hoe de JS van de theme selector eruit ziet en wat het doet:
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/b1d11003-b2fc-44e8-925a-81a1bb994932" width=75 height=75 display=inline>
+Javascript voor de theme selector feature:
+
 ```JS
 // Definieer een selector voor de knop die momenteel wordt ingedrukt
 const pressedButtonSelector = '[data-theme][aria-pressed="true"]';
