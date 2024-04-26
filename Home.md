@@ -46,6 +46,17 @@ Schetsen tijdens de sprint planning (sprint 9):
 # Wat ik heb gebouwd
 [Hier](https://github.com/KaanKalmi/S10-enhanced-website/commits/main/) staat alles in wat ik heb gedaan per commit.
 
+### Image Responsiveness
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/bc6a923c-5c17-4416-9c14-f184cf52a967" width=75 height=75 display=inline>
+
+```html
+<picture>
+   <source srcset="https://fdnd-agency.directus.app/assets/<%= sdg.icon %>?format=avif&eight=450&width=450" type="image/avif">
+   <source srcset="https://fdnd-agency.directus.app/assets/<%= sdg.icon %>?format=webp&eight=450&width=450" type="image/webp">
+   <img src="https://fdnd-agency.directus.app/assets/<%= sdg.icon %>" alt="<%= sdg.title %>" class="sdg">
+</picture>
+```
+
 ### Theme Selection Feature
 <img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/bc6a923c-5c17-4416-9c14-f184cf52a967" width=75 height=75 display=inline>
 HTML voor de theme selector:
