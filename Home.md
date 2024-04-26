@@ -51,7 +51,9 @@ Hoe de HTML van de theme selector eruit ziet:
 
 ```html
 <div class="theme-switcher">
-   <button data-theme="dark" aria-pressed="true">Dark</button>
+   <!-- data-theme is een custom data attribute en zorgt ervoor dat je data kan opslaan in een HTML element-->
+   <!-- aria-pressed is een ARIA (Accessible Rich Internet Applications) attribute dat aangeeft of de button ingedrukt is of niet-->
+   <button data-theme="dark" aria-pressed="true">Dark</button> 
    <button data-theme="forest" aria-pressed="false">Forest</button>
    <button data-theme="light" aria-pressed="false">Light</button>
    <button data-theme="cherry" aria-pressed="false">Cherry</button>
@@ -60,8 +62,8 @@ Hoe de HTML van de theme selector eruit ziet:
 
 Hoe de CSS van de theme selector eruit ziet:
 ```css
-:root,
-[data-selected-theme="dark"] {
+:root, /* Psuedo class dat de root van het document ( in this case: <html> ) selecteert*/
+[data-selected-theme="dark"] { /* Dit is een attribute selector die elk element selecteert met de value 'dark' voor het data-selected-theme*/
     --text:#e9e8ec;
     --bg:#0d0b12;
     --prim:#ae9ed5;
@@ -69,7 +71,7 @@ Hoe de CSS van de theme selector eruit ziet:
     --accent:#794ee1;
 }
 
-[data-selected-theme="forest"] {
+[data-selected-theme="forest"] { /* Dit is een attribute selector die elk element selecteert met de value 'forest' voor het data-selected-theme*/
     --text:#f0f0f0;
     --bg:#0c130f;
     --prim:#9adab7;
@@ -77,7 +79,7 @@ Hoe de CSS van de theme selector eruit ziet:
     --accent:#2cf588;
 }
 
-[data-selected-theme="light"] {
+[data-selected-theme="light"] { /* Dit is een attribute selector die elk element selecteert met de value 'light' voor het data-selected-theme*/
     --text: #0d0a0a;
     --bg: #FEFEFE;
     --prim: #B2AC88;
@@ -85,7 +87,7 @@ Hoe de CSS van de theme selector eruit ziet:
     --accent: #a0b095;
 }
 
-[data-selected-theme="cherry"] {
+[data-selected-theme="cherry"] { /* Dit is een attribute selector die elk element selecteert met de value 'cherry' voor het data-selected-theme*/
     --text:#0a151a;
     --bg:#fff7f7;
     --prim:#D2042D;
