@@ -239,6 +239,12 @@ AVIF formaat + resized:
 
 ***
 
+### Accessibility
+
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/72370f80-5417-4ddd-91d6-c3b08cdd6bdc" width=750>
+
+Ik moet nog de thema dopdown menu veranderen hij zit namelijk nu in een list een div en in de div een list item wat niet echt accessible is voor screenreaders. Ook moet ik de thema keuze server-side opslaan ipv client-side.
+
 # Project Integratie
 
 ***
