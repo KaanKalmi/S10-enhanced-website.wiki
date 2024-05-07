@@ -28,19 +28,13 @@ Schetsen tijdens de sprint planning (sprint 9):
 <img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/5ed1f0c6-edfa-46bb-87ef-233086fd656d" width=450px>
 
 # Nieuw Ontwerp
-### Color palette
-
-<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/f1711af0-9a7c-4e37-b733-12e1a7912d6e">
-
 ### Voorbeeld Dashboard
 
 <img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/4cc65cf1-ce83-4b09-809d-ff37896e51a6">
 
-### Light/Dark mode switch
-
-<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/7e2c6c4d-b8b6-4707-9e97-bbb43208aa57">
-<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/9487b6ed-7046-49e5-a5ca-03b9f5a5cc26">
-
+### Wat leuke ideeën:
+- Thema switch erin toevoegen
+- Een cursor following effect eraan toevoegen
 ***
 
 # Wat ik heb gebouwd
@@ -178,6 +172,53 @@ buttons.forEach((button) => {
 });
 ```
 
+
+### Cursor following effect:
+
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/bc6a923c-5c17-4416-9c14-f184cf52a967" width=75 height=75 display=inline>
+HTML voor de Cursor effect:
+
+```html
+<div id="blob"></div>
+<div id="blob-blur"></div>
+```
+
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/7a53ad17-277f-4895-a4bc-09061e941009" width=75 height=75 display=inline>
+CSS voor de Cursor effect:
+
+```css
+#blob {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	translate: -50% -50%;
+    z-index: -1;
+	filter: blur(calc(175px/2.15));
+	border-radius: 50%;
+	background: var(--blob-color);
+	width: 175px;
+	height: 175px;
+}
+
+#blob-blur {
+	position: absolute;
+	z-index: -1;
+    backdrop-filter: blur(22px);
+	width: 100%;
+	height: 100%;
+}
+```
+
+<img src="https://github.com/KaanKalmi/S10-enhanced-website/assets/144000125/b1d11003-b2fc-44e8-925a-81a1bb994932" width=75 height=75 display=inline>
+Javascript voor de Cursor effect:
+
+```JS
+document.body.onmousemove = function(event) { // wanneer muis beweegt doe:
+    var blob = document.getElementById('blob'); // zoek element met id 'blob'
+    blob.style.left = event.clientX + 'px'; // verander de x positie van 'blob' naar de x positie van de muis
+    blob.style.top = event.clientY + 'px'; // verander de y positie van 'blob' naar de y positie van de muis
+}
+```
 ***
 
 # Tests
